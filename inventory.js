@@ -1141,27 +1141,6 @@ window.INVENTORY = [
     "stockx": "https://stockx.com/it-it/nike-dunk-low-medium-curry"
   },
   {
-    "name": "DUNK LOW GREY FOG",
-    "size": "43",
-    "resell": 90,
-    "brand": "Nike Dunk",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/102/529/153/original/815560_00.png.png",
-    "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/102/529/153/original/815560_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/102/529/161/medium/815560_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/102/529/162/medium/815560_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/102/529/163/medium/815560_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/102/529/165/medium/815560_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/102/529/166/medium/815560_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/102/529/187/medium/815560_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/102/529/188/medium/815560_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/102/529/191/medium/815560_08.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/060/556/748/medium/815560_11.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/060/556/749/medium/815560_12.jpg.jpeg"
-    ],
-    "stockx": "https://stockx.com/it-it/nike-dunk-low-grey-fog"
-  },
-  {
     "name": "DUNK LOW POLAR BLUE",
     "size": "40",
     "resell": 80,
