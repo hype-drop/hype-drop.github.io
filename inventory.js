@@ -1348,8 +1348,18 @@ window.INVENTORY = [
     "size": "44",
     "resell": 100,
     "brand": "Nike Dunk",
-    "image": "",
-    "images": [],
+    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/071/445/308/original/719082_00.png.png",
+    "images": [
+      "https://image.goat.com/750/attachments/product_template_pictures/images/071/445/308/original/719082_00.png.png",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/310/medium/719082_01.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/309/medium/719082_02.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/307/medium/719082_03.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/306/medium/719082_04.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/304/medium/719082_05.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/303/medium/719082_06.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/305/medium/719082_07.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/300/medium/719082_08.jpg.jpeg"
+    ],
     "stockx": "https://stockx.com/it-it/nike-dunk-low-retro-white-black-2021"
   },
   {
@@ -1357,8 +1367,18 @@ window.INVENTORY = [
     "size": "44",
     "resell": 100,
     "brand": "Nike Dunk",
-    "image": "",
-    "images": [],
+    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/071/445/308/original/719082_00.png.png",
+    "images": [
+      "https://image.goat.com/750/attachments/product_template_pictures/images/071/445/308/original/719082_00.png.png",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/310/medium/719082_01.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/309/medium/719082_02.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/307/medium/719082_03.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/306/medium/719082_04.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/304/medium/719082_05.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/303/medium/719082_06.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/305/medium/719082_07.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/300/medium/719082_08.jpg.jpeg"
+    ],
     "stockx": "https://stockx.com/it-it/nike-dunk-low-retro-white-black-2021"
   },
   {
@@ -1366,8 +1386,18 @@ window.INVENTORY = [
     "size": "45",
     "resell": 100,
     "brand": "Nike Dunk",
-    "image": "",
-    "images": [],
+    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/071/445/308/original/719082_00.png.png",
+    "images": [
+      "https://image.goat.com/750/attachments/product_template_pictures/images/071/445/308/original/719082_00.png.png",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/310/medium/719082_01.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/309/medium/719082_02.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/307/medium/719082_03.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/306/medium/719082_04.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/304/medium/719082_05.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/303/medium/719082_06.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/305/medium/719082_07.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/071/445/300/medium/719082_08.jpg.jpeg"
+    ],
     "stockx": "https://stockx.com/it-it/nike-dunk-low-retro-white-black-2021"
   },
   {
