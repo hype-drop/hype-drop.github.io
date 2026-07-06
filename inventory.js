@@ -869,44 +869,6 @@ window.INVENTORY = [
     "stockx": "https://stockx.com/it-it/nike-dunk-low-union-argon"
   },
   {
-    "name": "DUNK LOW FUCHSIA GS",
-    "size": "39",
-    "resell": 70,
-    "brand": "Nike Dunk",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/095/804/331/original/1329415_00.png.png",
-    "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/095/804/331/original/1329415_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/095/804/333/medium/1329415_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/095/804/334/medium/1329415_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/095/804/336/medium/1329415_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/095/804/337/medium/1329415_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/095/804/338/medium/1329415_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/095/804/339/medium/1329415_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/095/804/340/medium/1329415_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/095/804/341/medium/1329415_08.jpg.jpeg"
-    ],
-    "stockx": "https://stockx.com/it-it/nike-dunk-low-laser-fuchsia-gs"
-  },
-  {
-    "name": "DUNK LOW FUCHSIA GS",
-    "size": "38.5",
-    "resell": 70,
-    "brand": "Nike Dunk",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/095/804/331/original/1329415_00.png.png",
-    "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/095/804/331/original/1329415_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/095/804/333/medium/1329415_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/095/804/334/medium/1329415_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/095/804/336/medium/1329415_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/095/804/337/medium/1329415_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/095/804/338/medium/1329415_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/095/804/339/medium/1329415_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/095/804/340/medium/1329415_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/095/804/341/medium/1329415_08.jpg.jpeg"
-    ],
-    "stockx": "https://stockx.com/it-it/nike-dunk-low-laser-fuchsia-gs"
-  },
-  {
     "name": "DUNK ARCHEO PINK WOMENS",
     "size": "39",
     "resell": 70,
@@ -1562,7 +1524,7 @@ window.INVENTORY = [
   },
   {
     "name": "DUNK LOW SP ST. JOHN'S",
-    "size": "40",
+    "size": "40.5",
     "resell": 110,
     "brand": "Nike Dunk",
     "image": "https://image.goat.com/750/attachments/product_template_pictures/images/082/597/718/original/616047_00.png.png",
