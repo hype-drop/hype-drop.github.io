@@ -1502,7 +1502,7 @@ window.INVENTORY = [
   {
     "name": "AIR JORDAN 1 HIGH OG A MA MANIERE",
     "size": "40",
-    "resell": 160,
+    "resell": 200,
     "brand": "Air Jordan 1",
     "image": "https://image.goat.com/750/attachments/product_template_pictures/images/071/724/031/original/808985_00.png.png",
     "images": [
