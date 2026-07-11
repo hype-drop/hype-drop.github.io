@@ -828,7 +828,7 @@ window.INVENTORY = [
     "stockx": "https://stockx.com/it-it/air-jordan-4-retro-se-black-canvas"
   },
   {
-    "name": "NIKE AIR TRAINER 1 TRAVIS",
+    "name": "NIKE AIR TRAINER 1 TRAVIS SCOTT",
     "size": "42.5",
     "resell": 120,
     "brand": "Nike",
