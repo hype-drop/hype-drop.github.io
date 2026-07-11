@@ -1543,20 +1543,6 @@ window.INVENTORY = [
     "stockx": "https://stockx.com/it-it/air-jordan-2-retro-low-sp-off-white-black-blue"
   },
   {
-    "name": "SUPREME SWEATSHIRT BLING BOX LOGO DARK BROWN",
-    "size": "M",
-    "resell": 250,
-    "brand": "Supreme",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/068/602/946/original/902547_00.png.png",
-    "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/068/602/946/original/902547_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/068/602/949/medium/902547_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/068/349/286/medium/902547_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/068/602/950/medium/902547_03.jpg.jpeg"
-    ],
-    "stockx": "https://stockx.com/it-it/supreme-bling-box-logo-hooded-sweatshirt-dark-brown?size=M"
-  },
-  {
     "name": "SUPREME SWEATSHIRT BOX LOGO FW 21 ROSA",
     "size": "M",
     "resell": 300,
