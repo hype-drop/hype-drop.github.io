@@ -461,8 +461,29 @@ window.INVENTORY = [
   },
   {
     "name": "AIR JORDAN 1 HIGH TAXI",
+    "size": "44",
+    "resell": 130,
+    "brand": "Air Jordan 1",
+    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/078/250/443/original/931515_00.png.png",
+    "images": [
+      "https://image.goat.com/750/attachments/product_template_pictures/images/078/250/443/original/931515_00.png.png",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/078/250/448/medium/931515_01.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/078/250/450/medium/931515_02.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/078/250/452/medium/931515_03.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/078/250/451/medium/931515_04.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/078/250/454/medium/931515_05.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/078/250/456/medium/931515_06.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/078/250/460/medium/931515_07.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/078/250/463/medium/931515_08.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/074/532/328/medium/931515_11.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/074/532/331/medium/931515_12.jpg.jpeg"
+    ],
+    "stockx": "https://stockx.com/air-jordan-1-retro-high-og-yellow-toe"
+  },
+  {
+    "name": "AIR JORDAN 1 HIGH TAXI",
     "size": "45",
-    "resell": 150,
+    "resell": 130,
     "brand": "Air Jordan 1",
     "image": "https://image.goat.com/750/attachments/product_template_pictures/images/078/250/443/original/931515_00.png.png",
     "images": [
@@ -483,7 +504,7 @@ window.INVENTORY = [
   {
     "name": "AIR JORDAN 1 HIGH TAXI",
     "size": "46",
-    "resell": 150,
+    "resell": 130,
     "brand": "Air Jordan 1",
     "image": "https://image.goat.com/750/attachments/product_template_pictures/images/078/250/443/original/931515_00.png.png",
     "images": [
