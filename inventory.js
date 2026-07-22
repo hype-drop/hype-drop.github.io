@@ -1502,25 +1502,6 @@ window.INVENTORY = [
     "stockx": "https://stockx.com/it-it/nike-dunk-low-st-johns-2020"
   },
   {
-    "name": "AIR MAX PATTA CLOROPHYL",
-    "size": "44.5",
-    "resell": 200,
-    "brand": "Nike",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/104/295/348/original/1450508_00.png.png",
-    "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/104/295/348/original/1450508_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/104/295/357/medium/1450508_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/104/295/358/medium/1450508_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/104/295/360/medium/1450508_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/104/295/362/medium/1450508_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/104/295/363/medium/1450508_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/104/295/366/medium/1450508_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/104/295/365/medium/1450508_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/104/295/369/medium/1450508_08.jpg.jpeg"
-    ],
-    "stockx": "https://stockx.com/it-it/nike-air-max-1-patta-chlorophyll-2024"
-  },
-  {
     "name": "AIR JORDAN 1 HIGH OG A MA MANIERE",
     "size": "40",
     "resell": 200,
