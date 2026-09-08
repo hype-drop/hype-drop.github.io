@@ -1,24 +1,5 @@
 window.INVENTORY = [
   {
-    "name": "ADIDAS CAMPUS GREY WHITE 00S",
-    "size": "38",
-    "resell": 80,
-    "brand": "Adidas",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/088/303/868/original/1135092_00.png.png",
-    "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/088/303/868/original/1135092_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/088/303/535/medium/1135092_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/088/303/533/medium/1135092_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/088/303/537/medium/1135092_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/088/303/538/medium/1135092_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/088/303/540/medium/1135092_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/088/303/541/medium/1135092_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/088/303/542/medium/1135092_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/088/303/543/medium/1135092_08.jpg.jpeg"
-    ],
-    "stockx": "https://stockx.com/it-it/adidas-campus-00s-grey-white"
-  },
-  {
     "name": "ADIDAS YEEZY CORE BLACK RED",
     "size": "39",
     "resell": 200,
@@ -544,27 +525,6 @@ window.INVENTORY = [
     "stockx": "https://stockx.com/air-jordan-1-retro-low-og-unc"
   },
   {
-    "name": "AIR JORDAN 1 LOW TRAVIS SCOTT OLIVE",
-    "size": "40",
-    "resell": 800,
-    "brand": "Air Jordan 1",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/086/614/364/original/1049526_00.png.png",
-    "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/086/614/364/original/1049526_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/086/872/318/medium/1049526_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/086/614/366/medium/1049526_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/086/614/368/medium/1049526_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/086/614/362/medium/1049526_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/086/614/361/medium/1049526_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/086/614/356/medium/1049526_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/086/614/357/medium/1049526_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/086/614/360/medium/1049526_08.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/086/614/358/medium/1049526_11.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/086/614/359/medium/1049526_12.jpg.jpeg"
-    ],
-    "stockx": "https://stockx.com/air-jordan-1-retro-low-og-sp-travis-scott-olive-w"
-  },
-  {
     "name": "AIR JORDAN 4 FROZEN MOMENTS",
     "size": "US 9W - 40.5",
     "resell": 400,
@@ -586,25 +546,25 @@ window.INVENTORY = [
     "stockx": "https://stockx.com/it-it/air-jordan-4-retro-frozen-moments-womens"
   },
   {
-    "name": "AIR JORDAN 4 BRED REIMAGINED",
-    "size": "40.5",
-    "resell": 220,
+    "name": "AIR JORDAN 4 FROZEN MOMENTS",
+    "size": "US 11.5W - 44",
+    "resell": 300,
     "brand": "Air Jordan 4",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/097/769/093/original/1293064_00.png.png",
+    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/091/513/731/original/1200353_00.png.png",
     "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/097/769/093/original/1293064_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/097/777/584/medium/1293064_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/097/777/585/medium/1293064_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/097/301/198/medium/1293064_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/097/301/199/medium/1293064_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/097/301/203/medium/1293064_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/097/301/211/medium/1293064_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/097/301/212/medium/1293064_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/097/301/213/medium/1293064_08.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/097/301/221/medium/1293064_11.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/097/301/228/medium/1293064_12.jpg.jpeg"
+      "https://image.goat.com/750/attachments/product_template_pictures/images/091/513/731/original/1200353_00.png.png",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/091/513/737/medium/1200353_01.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/091/513/735/medium/1200353_02.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/091/513/736/medium/1200353_03.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/091/513/733/medium/1200353_04.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/091/513/729/medium/1200353_05.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/091/513/728/medium/1200353_06.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/091/513/727/medium/1200353_07.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/091/513/730/medium/1200353_08.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/091/513/732/medium/1200353_11.jpg.jpeg",
+      "https://image.goat.com/attachments/product_template_additional_pictures/images/091/513/734/medium/1200353_12.jpg.jpeg"
     ],
-    "stockx": "https://stockx.com/it-it/air-jordan-4-retro-bred-reimagined"
+    "stockx": "https://stockx.com/it-it/air-jordan-4-retro-frozen-moments-womens"
   },
   {
     "name": "AIR JORDAN 4 BRED REIMAGINED",
@@ -1050,27 +1010,6 @@ window.INVENTORY = [
   {
     "name": "DUNK LOW UCLA",
     "size": "41",
-    "resell": 80,
-    "brand": "Nike Dunk",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/076/145/025/original/1008835_00.png.png",
-    "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/076/145/025/original/1008835_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/145/023/medium/1008835_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/145/028/medium/1008835_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/145/022/medium/1008835_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/145/024/medium/1008835_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/145/020/medium/1008835_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/145/015/medium/1008835_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/145/019/medium/1008835_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/145/016/medium/1008835_08.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/183/247/medium/1008835_11.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/183/259/medium/1008835_12.jpg.jpeg"
-    ],
-    "stockx": "https://stockx.com/it-it/nike-dunk-low-ucla"
-  },
-  {
-    "name": "DUNK LOW UCLA",
-    "size": "43",
     "resell": 80,
     "brand": "Nike Dunk",
     "image": "https://image.goat.com/750/attachments/product_template_pictures/images/076/145/025/original/1008835_00.png.png",
@@ -1557,18 +1496,5 @@ window.INVENTORY = [
       "https://image.goat.com/attachments/product_template_additional_pictures/images/064/822/948/medium/861812_03.jpg.jpeg"
     ],
     "stockx": "https://stockx.com/it-it/supreme-box-logo-hooded-sweatshirt-fw21-pink"
-  },
-  {
-    "name": "SUPREME SWEATSHIRT BURBERRY BOX LOGO",
-    "size": "M",
-    "resell": 400,
-    "brand": "Supreme",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/069/063/982/original/911108_00.png.png",
-    "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/069/063/982/original/911108_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/069/063/984/medium/911108_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/069/058/957/medium/911108_03.jpg.jpeg"
-    ],
-    "stockx": "https://stockx.com/it-it/supreme-burberry-box-logo-hooded-sweatshirt-heather-grey"
   }
 ];
