@@ -23,17 +23,9 @@ window.INVENTORY = [
     "size": "41",
     "resell": 140,
     "brand": "Air Jordan 1",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
+    "image": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
     "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/273/medium/994646_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/275/medium/994646_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/268/medium/994646_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/270/medium/994646_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/274/medium/994646_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/272/medium/994646_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/265/medium/994646_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/266/medium/994646_08.jpg.jpeg"
+      "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png"
     ],
     "stockx": "https://stockx.com/it-it/air-air-jordan-1-low-vintage-grey"
   },
@@ -42,17 +34,9 @@ window.INVENTORY = [
     "size": "41",
     "resell": 140,
     "brand": "Air Jordan 1",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
+    "image": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
     "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/273/medium/994646_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/275/medium/994646_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/268/medium/994646_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/270/medium/994646_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/274/medium/994646_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/272/medium/994646_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/265/medium/994646_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/266/medium/994646_08.jpg.jpeg"
+      "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png"
     ],
     "stockx": "https://stockx.com/it-it/air-air-jordan-1-low-vintage-grey"
   },
@@ -61,17 +45,9 @@ window.INVENTORY = [
     "size": "42",
     "resell": 140,
     "brand": "Air Jordan 1",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
+    "image": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
     "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/273/medium/994646_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/275/medium/994646_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/268/medium/994646_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/270/medium/994646_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/274/medium/994646_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/272/medium/994646_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/265/medium/994646_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/266/medium/994646_08.jpg.jpeg"
+      "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png"
     ],
     "stockx": "https://stockx.com/it-it/air-air-jordan-1-low-vintage-grey"
   },
@@ -80,17 +56,9 @@ window.INVENTORY = [
     "size": "42",
     "resell": 140,
     "brand": "Air Jordan 1",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
+    "image": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
     "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/273/medium/994646_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/275/medium/994646_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/268/medium/994646_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/270/medium/994646_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/274/medium/994646_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/272/medium/994646_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/265/medium/994646_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/266/medium/994646_08.jpg.jpeg"
+      "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png"
     ],
     "stockx": "https://stockx.com/it-it/air-air-jordan-1-low-vintage-grey"
   },
@@ -99,17 +67,9 @@ window.INVENTORY = [
     "size": "42",
     "resell": 140,
     "brand": "Air Jordan 1",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
+    "image": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
     "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/273/medium/994646_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/275/medium/994646_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/268/medium/994646_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/270/medium/994646_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/274/medium/994646_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/272/medium/994646_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/265/medium/994646_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/266/medium/994646_08.jpg.jpeg"
+      "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png"
     ],
     "stockx": "https://stockx.com/it-it/air-air-jordan-1-low-vintage-grey"
   },
@@ -118,17 +78,9 @@ window.INVENTORY = [
     "size": "42",
     "resell": 140,
     "brand": "Air Jordan 1",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
+    "image": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
     "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/273/medium/994646_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/275/medium/994646_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/268/medium/994646_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/270/medium/994646_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/274/medium/994646_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/272/medium/994646_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/265/medium/994646_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/266/medium/994646_08.jpg.jpeg"
+      "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png"
     ],
     "stockx": "https://stockx.com/it-it/air-air-jordan-1-low-vintage-grey"
   },
@@ -137,17 +89,9 @@ window.INVENTORY = [
     "size": "43",
     "resell": 140,
     "brand": "Air Jordan 1",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
+    "image": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
     "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/273/medium/994646_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/275/medium/994646_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/268/medium/994646_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/270/medium/994646_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/274/medium/994646_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/272/medium/994646_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/265/medium/994646_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/266/medium/994646_08.jpg.jpeg"
+      "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png"
     ],
     "stockx": "https://stockx.com/it-it/air-air-jordan-1-low-vintage-grey"
   },
@@ -156,17 +100,9 @@ window.INVENTORY = [
     "size": "44",
     "resell": 140,
     "brand": "Air Jordan 1",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
+    "image": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
     "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/273/medium/994646_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/275/medium/994646_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/268/medium/994646_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/270/medium/994646_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/274/medium/994646_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/272/medium/994646_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/265/medium/994646_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/144/266/medium/994646_08.jpg.jpeg"
+      "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/076/144/269/original/994646_00.png.png"
     ],
     "stockx": "https://stockx.com/it-it/air-air-jordan-1-low-vintage-grey"
   },
@@ -175,19 +111,9 @@ window.INVENTORY = [
     "size": "45.5",
     "resell": 120,
     "brand": "Air Jordan 1",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/059/758/648/original/695794_00.png.png",
+    "image": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/059/758/648/original/695794_00.png.png",
     "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/059/758/648/original/695794_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/059/758/651/medium/695794_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/059/758/654/medium/695794_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/059/758/655/medium/695794_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/059/758/660/medium/695794_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/059/758/664/medium/695794_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/059/758/665/medium/695794_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/059/758/667/medium/695794_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/059/758/669/medium/695794_08.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/059/758/673/medium/695794_11.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/059/758/675/medium/695794_12.jpg.jpeg"
+      "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/059/758/648/original/695794_00.png.png"
     ],
     "stockx": "https://stockx.com/it-it/air-jordan-1-low-og-shattered-backboard"
   },
@@ -215,17 +141,9 @@ window.INVENTORY = [
     "size": "40",
     "resell": 80,
     "brand": "Air Jordan 1",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/078/452/758/original/1037813_00.png.png",
+    "image": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/078/452/758/original/1037813_00.png.png",
     "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/078/452/758/original/1037813_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/078/452/759/medium/1037813_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/078/452/755/medium/1037813_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/078/452/756/medium/1037813_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/078/452/754/medium/1037813_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/078/452/753/medium/1037813_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/078/452/752/medium/1037813_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/078/452/751/medium/1037813_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/078/452/750/medium/1037813_08.jpg.jpeg"
+      "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/078/452/758/original/1037813_00.png.png"
     ],
     "stockx": "https://stockx.com/it-it/air-jordan-1-low-ice-blue-black-gs"
   },
@@ -405,17 +323,9 @@ window.INVENTORY = [
     "size": "42",
     "resell": 250,
     "brand": "Air Jordan 1",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/100/300/942/original/599627_00.png.png",
+    "image": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/100/300/942/original/599627_00.png.png",
     "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/100/300/942/original/599627_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/100/300/955/medium/599627_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/100/300/956/medium/599627_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/100/300/957/medium/599627_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/100/300/960/medium/599627_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/100/300/971/medium/599627_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/100/300/984/medium/599627_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/100/300/983/medium/599627_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/100/300/982/medium/599627_08.jpg.jpeg"
+      "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/100/300/942/original/599627_00.png.png"
     ],
     "stockx": "https://stockx.com/air-jordan-1-retro-high-white-university-blue-black"
   },
@@ -424,19 +334,9 @@ window.INVENTORY = [
     "size": "US 6W - 36.5",
     "resell": 130,
     "brand": "Air Jordan 1",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/063/954/118/original/709706_00.png.png",
+    "image": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/063/954/118/original/709706_00.png.png",
     "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/063/954/118/original/709706_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/063/954/120/medium/709706_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/063/954/121/medium/709706_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/063/954/122/medium/709706_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/063/954/126/medium/709706_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/063/954/128/medium/709706_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/063/954/129/medium/709706_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/063/954/130/medium/709706_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/063/954/131/medium/709706_08.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/063/954/133/medium/709706_11.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/063/954/134/medium/709706_12.jpg.jpeg"
+      "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/063/954/118/original/709706_00.png.png"
     ],
     "stockx": "https://stockx.com/air-jordan-1-retro-high-og-atmosphere-w"
   },
@@ -731,25 +631,6 @@ window.INVENTORY = [
     "stockx": "https://stockx.com/it-it/air-jordan-4-retro-military-blue-2024-gs"
   },
   {
-    "name": "AIR JORDAN 4 MILITARY BLUE GS",
-    "size": "40",
-    "resell": 200,
-    "brand": "Air Jordan 4",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/098/838/963/original/1332339_00.png.png",
-    "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/098/838/963/original/1332339_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/098/838/969/medium/1332339_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/098/838/968/medium/1332339_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/098/838/967/medium/1332339_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/098/838/985/medium/1332339_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/098/838/986/medium/1332339_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/098/838/990/medium/1332339_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/098/838/987/medium/1332339_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/098/838/988/medium/1332339_08.jpg.jpeg"
-    ],
-    "stockx": "https://stockx.com/it-it/air-jordan-4-retro-military-blue-2024-gs"
-  },
-  {
     "name": "AIR JORDAN 4 MESSY ROOM GS",
     "size": "37.5",
     "resell": 120,
@@ -974,17 +855,9 @@ window.INVENTORY = [
     "size": "40",
     "resell": 80,
     "brand": "Nike Dunk",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/081/532/326/original/1043540_00.png.png",
+    "image": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/081/532/326/original/1043540_00.png.png",
     "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/081/532/326/original/1043540_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/081/532/329/medium/1043540_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/081/532/330/medium/1043540_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/081/532/334/medium/1043540_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/081/532/335/medium/1043540_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/081/532/338/medium/1043540_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/081/532/336/medium/1043540_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/081/532/339/medium/1043540_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/081/532/345/medium/1043540_08.jpg.jpeg"
+      "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/081/532/326/original/1043540_00.png.png"
     ],
     "stockx": "https://stockx.com/it-it/nike-dunk-low-peach-cream-w"
   },
@@ -1012,19 +885,9 @@ window.INVENTORY = [
     "size": "41",
     "resell": 80,
     "brand": "Nike Dunk",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/076/145/025/original/1008835_00.png.png",
+    "image": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/076/145/025/original/1008835_00.png.png",
     "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/076/145/025/original/1008835_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/145/023/medium/1008835_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/145/028/medium/1008835_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/145/022/medium/1008835_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/145/024/medium/1008835_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/145/020/medium/1008835_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/145/015/medium/1008835_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/145/019/medium/1008835_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/145/016/medium/1008835_08.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/183/247/medium/1008835_11.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/076/183/259/medium/1008835_12.jpg.jpeg"
+      "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/076/145/025/original/1008835_00.png.png"
     ],
     "stockx": "https://stockx.com/it-it/nike-dunk-low-ucla"
   },
@@ -1084,19 +947,9 @@ window.INVENTORY = [
     "size": "41",
     "resell": 130,
     "brand": "Nike Dunk",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/100/297/351/original/642645_00.png.png",
+    "image": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/100/297/351/original/642645_00.png.png",
     "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/100/297/351/original/642645_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/100/297/364/medium/642645_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/100/297/367/medium/642645_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/100/297/366/medium/642645_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/100/297/368/medium/642645_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/100/297/371/medium/642645_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/100/297/372/medium/642645_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/100/297/374/medium/642645_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/100/297/377/medium/642645_08.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/100/579/918/medium/642645_11.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/100/579/919/medium/642645_12.jpg.jpeg"
+      "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/100/297/351/original/642645_00.png.png"
     ],
     "stockx": "https://stockx.com/it-it/nike-dunk-low-medium-curry"
   },
@@ -1405,19 +1258,9 @@ window.INVENTORY = [
     "size": "38",
     "resell": 150,
     "brand": "Nike Dunk",
-    "image": "https://image.goat.com/750/attachments/product_template_pictures/images/079/877/493/original/603667_00.png.png",
+    "image": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/079/877/493/original/603667_00.png.png",
     "images": [
-      "https://image.goat.com/750/attachments/product_template_pictures/images/079/877/493/original/603667_00.png.png",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/079/877/501/medium/603667_01.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/079/877/496/medium/603667_02.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/079/877/500/medium/603667_03.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/079/877/494/medium/603667_04.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/079/877/498/medium/603667_05.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/079/877/499/medium/603667_06.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/079/877/495/medium/603667_07.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/079/877/497/medium/603667_08.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/079/877/503/medium/603667_11.jpg.jpeg",
-      "https://image.goat.com/attachments/product_template_additional_pictures/images/079/877/502/medium/603667_12.jpg.jpeg"
+      "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/079/877/493/original/603667_00.png.png"
     ],
     "stockx": "https://stockx.com/it-it/nike-dunk-low-sp-kentucky"
   },
